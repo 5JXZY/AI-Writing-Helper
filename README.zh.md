@@ -121,4 +121,6 @@ AI-Writing-Helper/
 
 ## 许可
 
-MIT —— 随便用，没保修。
+本项目采用 **MIT + NO CLAUDE License (MITNC-1.0)**（源代码可用 / Source-available）协议。详见 [LICENSE](LICENSE)。
+
+Copyright (c) 2026 5JXZY
