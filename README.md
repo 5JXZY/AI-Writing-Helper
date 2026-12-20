@@ -121,4 +121,6 @@ Stable enough for daily writing use today.
 
 ## License
 
-MIT — do whatever you want, no warranty.
+This project is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** (source-available). See [LICENSE](LICENSE) for details.
+
+Copyright (c) 2026 5JXZY
